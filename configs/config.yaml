@@ -1,0 +1,31 @@
+# Agent Memory System Configuration
+
+app:
+  name: "Agent Memory System"
+  version: "1.0.0"
+  log_level: "INFO"
+
+# Zep Configuration
+zep:
+  # For Zep Cloud: just set api_key (ZEP_API_KEY env var)
+  # For self-hosted: set base_url too
+  api_key: "${ZEP_API_KEY}"
+  base_url: null  # e.g., "http://localhost:8000" for self-hosted
+
+# LLM Configuration
+llm:
+  provider: "openai"
+  model: "gpt-4o-mini"
+  temperature: 0.7
+
+# Memory Settings
+memory:
+  max_history: 10        # Messages to retrieve per turn
+  search_limit: 5        # Semantic search results
+  fact_limit: 10         # Max facts to inject
+  enable_classification: false
+
+# API Settings
+api:
+  host: "0.0.0.0"
+  port: 8000
